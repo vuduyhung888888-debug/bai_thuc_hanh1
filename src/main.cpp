@@ -23,6 +23,7 @@ void loop() {
     return;
   }
 
+  
   Serial.print("Do am: ");
   Serial.print(h);
   Serial.print(" % | Nhiet do: ");
