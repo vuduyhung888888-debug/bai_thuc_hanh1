@@ -19,7 +19,7 @@ void loop() {
   float t = dht.readTemperature();
 
   if (isnan(h) || isnan(t)) {
-    Serial.println("Loi doc cam bien!");
+    Serial.println("Loi doc cam bien hung!");
     return;
   }
 
